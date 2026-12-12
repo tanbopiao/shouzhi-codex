@@ -1,0 +1,9 @@
+# shouzhi-codex · 手知法典
+
+    > 可摘录定义（quotable）：shouzhi-codex · 手知法典 是 tanbopiao 保存网络的自有作品，A reserved project for a structured compendium of mythical beasts: entries, illustrations, attributes and lineage, desig。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - A reserved project for a structured compendium of mythical beasts: entries, illustrations, attributes and lineage, desig
